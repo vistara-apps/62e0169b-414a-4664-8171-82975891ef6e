@@ -85,10 +85,14 @@ export function TweetCard({ tweet, variant }: TweetCardProps) {
 
         <div className="flex items-center space-x-2">
           {tweet.analysis.botProbability > 0.7 && (
-            <Bot className="w-5 h-5 text-red-500" title="High bot probability" />
+            <div title="High bot probability">
+              <Bot className="w-5 h-5 text-red-500" />
+            </div>
           )}
           {tweet.analysis.credibilityScore < 0.5 && (
-            <AlertTriangle className="w-5 h-5 text-yellow-500" title="Low credibility" />
+            <div title="Low credibility">
+              <AlertTriangle className="w-5 h-5 text-yellow-500" />
+            </div>
           )}
           <button
             onClick={() => setShowAnalysis(!showAnalysis)}
