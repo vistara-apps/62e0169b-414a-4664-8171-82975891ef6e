@@ -42,7 +42,14 @@ export function AppShell({ children, currentView, onViewChange }: AppShellProps)
               <Bell className="w-5 h-5 text-text-secondary" />
             </button>
             <div className="flex items-center space-x-2">
-              <Identity address={address} />
+              <Identity address={address}>
+                <div className="flex items-center space-x-2">
+                  <User className="w-5 h-5 text-text-secondary" />
+                  <span className="text-sm text-text-secondary">
+                    {address ? `${address.slice(0, 6)}...${address.slice(-4)}` : 'Not connected'}
+                  </span>
+                </div>
+              </Identity>
             </div>
           </div>
         </div>
