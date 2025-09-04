@@ -1,0 +1,14 @@
+{
+  "name": "ChronoFilter",
+  "description": "ChronoFilter is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://chronofilter-2bpo.vercel.app",
+  "properties": {
+    "app": {
+      "name": "ChronoFilter",
+      "description": "ChronoFilter is a Base Mini App built with Zara.",
+      "url": "https://chronofilter-2bpo.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
